@@ -1,0 +1,15 @@
+{
+  "name": "ZaamTube Premium",
+  "short_name": "ZaamTube",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#ff0000",
+  "icons": [
+    {
+      "src": "image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
